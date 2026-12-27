@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "id": "omarchy-frosted-glass-floating.bar",
   "name": "Frosted Glass Floating Bar",
-  "version": "1.0.0",
-  "author": "Omarchy",
-  "description": "Stock Omarchy 4.6 bar with a gap on every edge and rounded corners (bar.floatGap, bar.cornerRadius)",
+  "version": "1.1.0",
+  "author": "Struki84",
+  "description": "Omarchy bar with a gap on every edge and rounded corners.",
   "kinds": [
     "bar"
   ],
